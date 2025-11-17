@@ -1,13 +1,13 @@
 #include "mbed.h"
 #include "EthernetNetIf.h"
 #include "HTTPClient.h"
-#include "SDHCFileSystem.h"
+#include "SDFileSystem.h"
 #include "TLV320.h"
 
 EthernetNetIf eth;                              //Ethernet object
 HTTPClient http;                                //HTTP object
 TLV320 audio(p9, p10, 52, p5, p6, p7, p8, p29); //TLV320 object
-SDFileSystem sd(p11, p12, p13, p14, "sd");      //SD Card object
+ sd(p11, p12, p13, p14, "sd");      //SD Card object
 InterruptIn volumeSet(p17);                     //Pin to set volume
 AnalogIn aIn(p19);                              //Volume control
 FILE *infp;                                     //File pointer object
